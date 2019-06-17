@@ -3,6 +3,7 @@
 # Modes of Operation
 ## Normal
 ### implementation example
+[link text]("ALT TEXT")
 ```C
 hal_timer0_enableModule();
 hal_timer0_setCompareValueA(128);
